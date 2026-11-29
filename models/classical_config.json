@@ -1,0 +1,4722 @@
+{
+  "method": "5B_empty_reference",
+  "input_size": [
+    64,
+    64
+  ],
+  "blur_ksize": 5,
+  "diff_thresh": 45,
+  "tau": 0.16,
+  "morph_kernel": 3,
+  "selection_metric": "val_f1_occupied",
+  "best_val_f1_occupied": 0.904282,
+  "best_val_accuracy": 0.898667,
+  "n_references": 168,
+  "search_seconds": 1.041,
+  "references": {
+    "pucpr__1": {
+      "camera_id": "pucpr",
+      "space_id": "1",
+      "source_sample_id": "pucpr_2012-10-13_180403_s1",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_1.png",
+      "polygon": [
+        [
+          278,
+          230
+        ],
+        [
+          290,
+          186
+        ],
+        [
+          324,
+          185
+        ],
+        [
+          308,
+          230
+        ]
+      ]
+    },
+    "pucpr__10": {
+      "camera_id": "pucpr",
+      "space_id": "10",
+      "source_sample_id": "pucpr_2012-10-13_090341_s10",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_10.png",
+      "polygon": [
+        [
+          603,
+          186
+        ],
+        [
+          634,
+          188
+        ],
+        [
+          631,
+          227
+        ],
+        [
+          598,
+          230
+        ]
+      ]
+    },
+    "pucpr__100": {
+      "camera_id": "pucpr",
+      "space_id": "100",
+      "source_sample_id": "pucpr_2012-09-12_082107_s100",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_100.png",
+      "polygon": [
+        [
+          624,
+          569
+        ],
+        [
+          629,
+          509
+        ],
+        [
+          683,
+          507
+        ],
+        [
+          679,
+          570
+        ]
+      ]
+    },
+    "pucpr__11": {
+      "camera_id": "pucpr",
+      "space_id": "11",
+      "source_sample_id": "pucpr_2012-09-28_072601_s11",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_11.png",
+      "polygon": [
+        [
+          634,
+          187
+        ],
+        [
+          664,
+          188
+        ],
+        [
+          664,
+          226
+        ],
+        [
+          632,
+          224
+        ]
+      ]
+    },
+    "pucpr__12": {
+      "camera_id": "pucpr",
+      "space_id": "12",
+      "source_sample_id": "pucpr_2012-09-12_070755_s12",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_12.png",
+      "polygon": [
+        [
+          669,
+          186
+        ],
+        [
+          699,
+          188
+        ],
+        [
+          699,
+          227
+        ],
+        [
+          665,
+          225
+        ]
+      ]
+    },
+    "pucpr__13": {
+      "camera_id": "pucpr",
+      "space_id": "13",
+      "source_sample_id": "pucpr_2012-10-31_133318_s13",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-31",
+      "ref_path": "models/references/pucpr__space_13.png",
+      "polygon": [
+        [
+          705,
+          184
+        ],
+        [
+          734,
+          185
+        ],
+        [
+          734,
+          222
+        ],
+        [
+          702,
+          222
+        ]
+      ]
+    },
+    "pucpr__14": {
+      "camera_id": "pucpr",
+      "space_id": "14",
+      "source_sample_id": "pucpr_2012-10-13_125350_s14",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_14.png",
+      "polygon": [
+        [
+          736,
+          182
+        ],
+        [
+          772,
+          183
+        ],
+        [
+          769,
+          223
+        ],
+        [
+          735,
+          225
+        ]
+      ]
+    },
+    "pucpr__15": {
+      "camera_id": "pucpr",
+      "space_id": "15",
+      "source_sample_id": "pucpr_2012-10-13_065336_s15",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_15.png",
+      "polygon": [
+        [
+          775,
+          183
+        ],
+        [
+          807,
+          182
+        ],
+        [
+          805,
+          225
+        ],
+        [
+          775,
+          225
+        ]
+      ]
+    },
+    "pucpr__16": {
+      "camera_id": "pucpr",
+      "space_id": "16",
+      "source_sample_id": "pucpr_2012-09-28_074602_s16",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_16.png",
+      "polygon": [
+        [
+          807,
+          183
+        ],
+        [
+          840,
+          185
+        ],
+        [
+          842,
+          222
+        ],
+        [
+          812,
+          220
+        ]
+      ]
+    },
+    "pucpr__17": {
+      "camera_id": "pucpr",
+      "space_id": "17",
+      "source_sample_id": "pucpr_2012-10-13_071837_s17",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_17.png",
+      "polygon": [
+        [
+          844,
+          183
+        ],
+        [
+          879,
+          188
+        ],
+        [
+          876,
+          219
+        ],
+        [
+          846,
+          222
+        ]
+      ]
+    },
+    "pucpr__18": {
+      "camera_id": "pucpr",
+      "space_id": "18",
+      "source_sample_id": "pucpr_2012-10-13_084340_s18",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_18.png",
+      "polygon": [
+        [
+          880,
+          183
+        ],
+        [
+          915,
+          182
+        ],
+        [
+          915,
+          219
+        ],
+        [
+          886,
+          219
+        ]
+      ]
+    },
+    "pucpr__19": {
+      "camera_id": "pucpr",
+      "space_id": "19",
+      "source_sample_id": "pucpr_2012-10-13_070837_s19",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_19.png",
+      "polygon": [
+        [
+          918,
+          183
+        ],
+        [
+          955,
+          182
+        ],
+        [
+          956,
+          222
+        ],
+        [
+          917,
+          222
+        ]
+      ]
+    },
+    "pucpr__2": {
+      "camera_id": "pucpr",
+      "space_id": "2",
+      "source_sample_id": "pucpr_2012-09-28_172629_s2",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_2.png",
+      "polygon": [
+        [
+          325,
+          185
+        ],
+        [
+          355,
+          185
+        ],
+        [
+          344,
+          233
+        ],
+        [
+          310,
+          233
+        ]
+      ]
+    },
+    "pucpr__20": {
+      "camera_id": "pucpr",
+      "space_id": "20",
+      "source_sample_id": "pucpr_2012-09-28_150122_s20",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_20.png",
+      "polygon": [
+        [
+          956,
+          178
+        ],
+        [
+          989,
+          177
+        ],
+        [
+          992,
+          222
+        ],
+        [
+          962,
+          222
+        ]
+      ]
+    },
+    "pucpr__21": {
+      "camera_id": "pucpr",
+      "space_id": "21",
+      "source_sample_id": "pucpr_2012-09-28_131617_s21",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_21.png",
+      "polygon": [
+        [
+          987,
+          180
+        ],
+        [
+          1022,
+          181
+        ],
+        [
+          1027,
+          219
+        ],
+        [
+          993,
+          218
+        ]
+      ]
+    },
+    "pucpr__22": {
+      "camera_id": "pucpr",
+      "space_id": "22",
+      "source_sample_id": "pucpr_2012-10-14_104448_s22",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_22.png",
+      "polygon": [
+        [
+          1022,
+          178
+        ],
+        [
+          1057,
+          175
+        ],
+        [
+          1068,
+          220
+        ],
+        [
+          1029,
+          220
+        ]
+      ]
+    },
+    "pucpr__23": {
+      "camera_id": "pucpr",
+      "space_id": "23",
+      "source_sample_id": "pucpr_2012-10-28_123703_s23",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-28",
+      "ref_path": "models/references/pucpr__space_23.png",
+      "polygon": [
+        [
+          226,
+          307
+        ],
+        [
+          243,
+          267
+        ],
+        [
+          280,
+          268
+        ],
+        [
+          260,
+          310
+        ]
+      ]
+    },
+    "pucpr__24": {
+      "camera_id": "pucpr",
+      "space_id": "24",
+      "source_sample_id": "pucpr_2012-10-13_071837_s24",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_24.png",
+      "polygon": [
+        [
+          259,
+          310
+        ],
+        [
+          278,
+          265
+        ],
+        [
+          312,
+          270
+        ],
+        [
+          296,
+          306
+        ]
+      ]
+    },
+    "pucpr__25": {
+      "camera_id": "pucpr",
+      "space_id": "25",
+      "source_sample_id": "pucpr_2012-09-28_131617_s25",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_25.png",
+      "polygon": [
+        [
+          295,
+          304
+        ],
+        [
+          312,
+          266
+        ],
+        [
+          344,
+          268
+        ],
+        [
+          330,
+          312
+        ]
+      ]
+    },
+    "pucpr__26": {
+      "camera_id": "pucpr",
+      "space_id": "26",
+      "source_sample_id": "pucpr_2012-10-13_075338_s26",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_26.png",
+      "polygon": [
+        [
+          335,
+          310
+        ],
+        [
+          347,
+          268
+        ],
+        [
+          386,
+          270
+        ],
+        [
+          371,
+          310
+        ]
+      ]
+    },
+    "pucpr__27": {
+      "camera_id": "pucpr",
+      "space_id": "27",
+      "source_sample_id": "pucpr_2012-10-13_062334_s27",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_27.png",
+      "polygon": [
+        [
+          377,
+          306
+        ],
+        [
+          387,
+          268
+        ],
+        [
+          424,
+          270
+        ],
+        [
+          406,
+          312
+        ]
+      ]
+    },
+    "pucpr__28": {
+      "camera_id": "pucpr",
+      "space_id": "28",
+      "source_sample_id": "pucpr_2012-10-13_112847_s28",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_28.png",
+      "polygon": [
+        [
+          426,
+          305
+        ],
+        [
+          431,
+          269
+        ],
+        [
+          471,
+          270
+        ],
+        [
+          460,
+          310
+        ]
+      ]
+    },
+    "pucpr__29": {
+      "camera_id": "pucpr",
+      "space_id": "29",
+      "source_sample_id": "pucpr_2012-09-12_071822_s29",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_29.png",
+      "polygon": [
+        [
+          458,
+          308
+        ],
+        [
+          471,
+          267
+        ],
+        [
+          503,
+          269
+        ],
+        [
+          498,
+          311
+        ]
+      ]
+    },
+    "pucpr__3": {
+      "camera_id": "pucpr",
+      "space_id": "3",
+      "source_sample_id": "pucpr_2012-10-13_120849_s3",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_3.png",
+      "polygon": [
+        [
+          355,
+          185
+        ],
+        [
+          388,
+          186
+        ],
+        [
+          374,
+          233
+        ],
+        [
+          345,
+          230
+        ]
+      ]
+    },
+    "pucpr__30": {
+      "camera_id": "pucpr",
+      "space_id": "30",
+      "source_sample_id": "pucpr_2012-10-13_170901_s30",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_30.png",
+      "polygon": [
+        [
+          503,
+          305
+        ],
+        [
+          510,
+          264
+        ],
+        [
+          546,
+          264
+        ],
+        [
+          537,
+          306
+        ]
+      ]
+    },
+    "pucpr__31": {
+      "camera_id": "pucpr",
+      "space_id": "31",
+      "source_sample_id": "pucpr_2012-10-14_112450_s31",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_31.png",
+      "polygon": [
+        [
+          537,
+          307
+        ],
+        [
+          542,
+          266
+        ],
+        [
+          580,
+          269
+        ],
+        [
+          573,
+          304
+        ]
+      ]
+    },
+    "pucpr__32": {
+      "camera_id": "pucpr",
+      "space_id": "32",
+      "source_sample_id": "pucpr_2012-10-13_135853_s32",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_32.png",
+      "polygon": [
+        [
+          573,
+          305
+        ],
+        [
+          578,
+          266
+        ],
+        [
+          618,
+          263
+        ],
+        [
+          611,
+          308
+        ]
+      ]
+    },
+    "pucpr__33": {
+      "camera_id": "pucpr",
+      "space_id": "33",
+      "source_sample_id": "pucpr_2012-09-12_060516_s33",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_33.png",
+      "polygon": [
+        [
+          614,
+          306
+        ],
+        [
+          619,
+          263
+        ],
+        [
+          655,
+          263
+        ],
+        [
+          650,
+          307
+        ]
+      ]
+    },
+    "pucpr__34": {
+      "camera_id": "pucpr",
+      "space_id": "34",
+      "source_sample_id": "pucpr_2012-10-13_082840_s34",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_34.png",
+      "polygon": [
+        [
+          648,
+          307
+        ],
+        [
+          653,
+          266
+        ],
+        [
+          688,
+          264
+        ],
+        [
+          687,
+          307
+        ]
+      ]
+    },
+    "pucpr__35": {
+      "camera_id": "pucpr",
+      "space_id": "35",
+      "source_sample_id": "pucpr_2012-10-13_163900_s35",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_35.png",
+      "polygon": [
+        [
+          689,
+          309
+        ],
+        [
+          692,
+          260
+        ],
+        [
+          726,
+          262
+        ],
+        [
+          727,
+          307
+        ]
+      ]
+    },
+    "pucpr__36": {
+      "camera_id": "pucpr",
+      "space_id": "36",
+      "source_sample_id": "pucpr_2012-09-28_143120_s36",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_36.png",
+      "polygon": [
+        [
+          728,
+          305
+        ],
+        [
+          731,
+          265
+        ],
+        [
+          766,
+          264
+        ],
+        [
+          765,
+          307
+        ]
+      ]
+    },
+    "pucpr__37": {
+      "camera_id": "pucpr",
+      "space_id": "37",
+      "source_sample_id": "pucpr_2012-10-13_121349_s37",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_37.png",
+      "polygon": [
+        [
+          763,
+          305
+        ],
+        [
+          766,
+          261
+        ],
+        [
+          807,
+          260
+        ],
+        [
+          804,
+          306
+        ]
+      ]
+    },
+    "pucpr__38": {
+      "camera_id": "pucpr",
+      "space_id": "38",
+      "source_sample_id": "pucpr_2012-10-13_083340_s38",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_38.png",
+      "polygon": [
+        [
+          809,
+          306
+        ],
+        [
+          809,
+          261
+        ],
+        [
+          846,
+          254
+        ],
+        [
+          848,
+          303
+        ]
+      ]
+    },
+    "pucpr__39": {
+      "camera_id": "pucpr",
+      "space_id": "39",
+      "source_sample_id": "pucpr_2012-10-14_060436_s39",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_39.png",
+      "polygon": [
+        [
+          849,
+          305
+        ],
+        [
+          850,
+          257
+        ],
+        [
+          885,
+          257
+        ],
+        [
+          889,
+          310
+        ]
+      ]
+    },
+    "pucpr__4": {
+      "camera_id": "pucpr",
+      "space_id": "4",
+      "source_sample_id": "pucpr_2012-09-28_141119_s4",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_4.png",
+      "polygon": [
+        [
+          389,
+          185
+        ],
+        [
+          421,
+          184
+        ],
+        [
+          412,
+          232
+        ],
+        [
+          375,
+          231
+        ]
+      ]
+    },
+    "pucpr__40": {
+      "camera_id": "pucpr",
+      "space_id": "40",
+      "source_sample_id": "pucpr_2012-09-28_080602_s40",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_40.png",
+      "polygon": [
+        [
+          888,
+          307
+        ],
+        [
+          885,
+          258
+        ],
+        [
+          925,
+          254
+        ],
+        [
+          931,
+          306
+        ]
+      ]
+    },
+    "pucpr__41": {
+      "camera_id": "pucpr",
+      "space_id": "41",
+      "source_sample_id": "pucpr_2012-09-12_071308_s41",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_41.png",
+      "polygon": [
+        [
+          932,
+          307
+        ],
+        [
+          928,
+          261
+        ],
+        [
+          960,
+          257
+        ],
+        [
+          969,
+          305
+        ]
+      ]
+    },
+    "pucpr__42": {
+      "camera_id": "pucpr",
+      "space_id": "42",
+      "source_sample_id": "pucpr_2012-10-13_131851_s42",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_42.png",
+      "polygon": [
+        [
+          971,
+          309
+        ],
+        [
+          966,
+          261
+        ],
+        [
+          1001,
+          255
+        ],
+        [
+          1014,
+          303
+        ]
+      ]
+    },
+    "pucpr__43": {
+      "camera_id": "pucpr",
+      "space_id": "43",
+      "source_sample_id": "pucpr_2012-10-13_061334_s43",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_43.png",
+      "polygon": [
+        [
+          1017,
+          307
+        ],
+        [
+          1011,
+          258
+        ],
+        [
+          1042,
+          256
+        ],
+        [
+          1054,
+          304
+        ]
+      ]
+    },
+    "pucpr__44": {
+      "camera_id": "pucpr",
+      "space_id": "44",
+      "source_sample_id": "pucpr_2012-10-13_162900_s44",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_44.png",
+      "polygon": [
+        [
+          1055,
+          303
+        ],
+        [
+          1051,
+          259
+        ],
+        [
+          1083,
+          258
+        ],
+        [
+          1098,
+          306
+        ]
+      ]
+    },
+    "pucpr__45": {
+      "camera_id": "pucpr",
+      "space_id": "45",
+      "source_sample_id": "pucpr_2012-09-12_061030_s45",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_45.png",
+      "polygon": [
+        [
+          202,
+          361
+        ],
+        [
+          218,
+          304
+        ],
+        [
+          249,
+          309
+        ],
+        [
+          240,
+          359
+        ]
+      ]
+    },
+    "pucpr__46": {
+      "camera_id": "pucpr",
+      "space_id": "46",
+      "source_sample_id": "pucpr_2012-10-13_134352_s46",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_46.png",
+      "polygon": [
+        [
+          234,
+          362
+        ],
+        [
+          253,
+          305
+        ],
+        [
+          291,
+          305
+        ],
+        [
+          275,
+          363
+        ]
+      ]
+    },
+    "pucpr__47": {
+      "camera_id": "pucpr",
+      "space_id": "47",
+      "source_sample_id": "pucpr_2012-10-13_063335_s47",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_47.png",
+      "polygon": [
+        [
+          272,
+          360
+        ],
+        [
+          285,
+          301
+        ],
+        [
+          323,
+          302
+        ],
+        [
+          304,
+          361
+        ]
+      ]
+    },
+    "pucpr__48": {
+      "camera_id": "pucpr",
+      "space_id": "48",
+      "source_sample_id": "pucpr_2012-10-28_140708_s48",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-28",
+      "ref_path": "models/references/pucpr__space_48.png",
+      "polygon": [
+        [
+          307,
+          365
+        ],
+        [
+          322,
+          308
+        ],
+        [
+          359,
+          308
+        ],
+        [
+          346,
+          364
+        ]
+      ]
+    },
+    "pucpr__49": {
+      "camera_id": "pucpr",
+      "space_id": "49",
+      "source_sample_id": "pucpr_2012-10-14_075440_s49",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_49.png",
+      "polygon": [
+        [
+          349,
+          364
+        ],
+        [
+          359,
+          306
+        ],
+        [
+          396,
+          306
+        ],
+        [
+          383,
+          362
+        ]
+      ]
+    },
+    "pucpr__5": {
+      "camera_id": "pucpr",
+      "space_id": "5",
+      "source_sample_id": "pucpr_2012-10-14_142958_s5",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_5.png",
+      "polygon": [
+        [
+          421,
+          187
+        ],
+        [
+          452,
+          190
+        ],
+        [
+          441,
+          232
+        ],
+        [
+          409,
+          231
+        ]
+      ]
+    },
+    "pucpr__50": {
+      "camera_id": "pucpr",
+      "space_id": "50",
+      "source_sample_id": "pucpr_2012-10-14_160001_s50",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_50.png",
+      "polygon": [
+        [
+          410,
+          365
+        ],
+        [
+          418,
+          307
+        ],
+        [
+          449,
+          308
+        ],
+        [
+          442,
+          368
+        ]
+      ]
+    },
+    "pucpr__51": {
+      "camera_id": "pucpr",
+      "space_id": "51",
+      "source_sample_id": "pucpr_2012-10-13_142354_s51",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_51.png",
+      "polygon": [
+        [
+          443,
+          366
+        ],
+        [
+          456,
+          306
+        ],
+        [
+          497,
+          309
+        ],
+        [
+          482,
+          363
+        ]
+      ]
+    },
+    "pucpr__52": {
+      "camera_id": "pucpr",
+      "space_id": "52",
+      "source_sample_id": "pucpr_2012-09-12_071822_s52",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_52.png",
+      "polygon": [
+        [
+          481,
+          364
+        ],
+        [
+          495,
+          310
+        ],
+        [
+          529,
+          309
+        ],
+        [
+          518,
+          365
+        ]
+      ]
+    },
+    "pucpr__53": {
+      "camera_id": "pucpr",
+      "space_id": "53",
+      "source_sample_id": "pucpr_2012-09-12_062611_s53",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_53.png",
+      "polygon": [
+        [
+          535,
+          304
+        ],
+        [
+          571,
+          308
+        ],
+        [
+          563,
+          362
+        ],
+        [
+          523,
+          364
+        ]
+      ]
+    },
+    "pucpr__54": {
+      "camera_id": "pucpr",
+      "space_id": "54",
+      "source_sample_id": "pucpr_2012-10-28_150711_s54",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-28",
+      "ref_path": "models/references/pucpr__space_54.png",
+      "polygon": [
+        [
+          565,
+          364
+        ],
+        [
+          573,
+          310
+        ],
+        [
+          604,
+          311
+        ],
+        [
+          604,
+          363
+        ]
+      ]
+    },
+    "pucpr__55": {
+      "camera_id": "pucpr",
+      "space_id": "55",
+      "source_sample_id": "pucpr_2012-10-13_100344_s55",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_55.png",
+      "polygon": [
+        [
+          606,
+          362
+        ],
+        [
+          612,
+          310
+        ],
+        [
+          648,
+          312
+        ],
+        [
+          644,
+          364
+        ]
+      ]
+    },
+    "pucpr__56": {
+      "camera_id": "pucpr",
+      "space_id": "56",
+      "source_sample_id": "pucpr_2012-09-28_074602_s56",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_56.png",
+      "polygon": [
+        [
+          643,
+          363
+        ],
+        [
+          650,
+          315
+        ],
+        [
+          685,
+          312
+        ],
+        [
+          685,
+          361
+        ]
+      ]
+    },
+    "pucpr__57": {
+      "camera_id": "pucpr",
+      "space_id": "57",
+      "source_sample_id": "pucpr_2012-10-14_165504_s57",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_57.png",
+      "polygon": [
+        [
+          690,
+          361
+        ],
+        [
+          691,
+          312
+        ],
+        [
+          724,
+          310
+        ],
+        [
+          721,
+          361
+        ]
+      ]
+    },
+    "pucpr__58": {
+      "camera_id": "pucpr",
+      "space_id": "58",
+      "source_sample_id": "pucpr_2012-09-28_114113_s58",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_58.png",
+      "polygon": [
+        [
+          725,
+          359
+        ],
+        [
+          728,
+          311
+        ],
+        [
+          766,
+          315
+        ],
+        [
+          764,
+          362
+        ]
+      ]
+    },
+    "pucpr__59": {
+      "camera_id": "pucpr",
+      "space_id": "59",
+      "source_sample_id": "pucpr_2012-10-13_053332_s59",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_59.png",
+      "polygon": [
+        [
+          768,
+          362
+        ],
+        [
+          767,
+          313
+        ],
+        [
+          804,
+          310
+        ],
+        [
+          802,
+          360
+        ]
+      ]
+    },
+    "pucpr__6": {
+      "camera_id": "pucpr",
+      "space_id": "6",
+      "source_sample_id": "pucpr_2012-10-31_094808_s6",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-31",
+      "ref_path": "models/references/pucpr__space_6.png",
+      "polygon": [
+        [
+          470,
+          184
+        ],
+        [
+          503,
+          187
+        ],
+        [
+          492,
+          230
+        ],
+        [
+          461,
+          229
+        ]
+      ]
+    },
+    "pucpr__60": {
+      "camera_id": "pucpr",
+      "space_id": "60",
+      "source_sample_id": "pucpr_2012-10-13_145856_s60",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_60.png",
+      "polygon": [
+        [
+          808,
+          358
+        ],
+        [
+          810,
+          308
+        ],
+        [
+          845,
+          310
+        ],
+        [
+          848,
+          360
+        ]
+      ]
+    },
+    "pucpr__61": {
+      "camera_id": "pucpr",
+      "space_id": "61",
+      "source_sample_id": "pucpr_2012-10-13_180904_s61",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_61.png",
+      "polygon": [
+        [
+          854,
+          362
+        ],
+        [
+          851,
+          311
+        ],
+        [
+          888,
+          312
+        ],
+        [
+          891,
+          356
+        ]
+      ]
+    },
+    "pucpr__62": {
+      "camera_id": "pucpr",
+      "space_id": "62",
+      "source_sample_id": "pucpr_2012-09-28_080602_s62",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_62.png",
+      "polygon": [
+        [
+          895,
+          359
+        ],
+        [
+          888,
+          314
+        ],
+        [
+          929,
+          311
+        ],
+        [
+          934,
+          356
+        ]
+      ]
+    },
+    "pucpr__63": {
+      "camera_id": "pucpr",
+      "space_id": "63",
+      "source_sample_id": "pucpr_2012-09-28_105110_s63",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_63.png",
+      "polygon": [
+        [
+          937,
+          362
+        ],
+        [
+          934,
+          314
+        ],
+        [
+          971,
+          309
+        ],
+        [
+          976,
+          356
+        ]
+      ]
+    },
+    "pucpr__64": {
+      "camera_id": "pucpr",
+      "space_id": "64",
+      "source_sample_id": "pucpr_2012-10-28_074148_s64",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-28",
+      "ref_path": "models/references/pucpr__space_64.png",
+      "polygon": [
+        [
+          980,
+          360
+        ],
+        [
+          972,
+          309
+        ],
+        [
+          1015,
+          307
+        ],
+        [
+          1022,
+          358
+        ]
+      ]
+    },
+    "pucpr__65": {
+      "camera_id": "pucpr",
+      "space_id": "65",
+      "source_sample_id": "pucpr_2012-10-14_060936_s65",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_65.png",
+      "polygon": [
+        [
+          1023,
+          360
+        ],
+        [
+          1017,
+          312
+        ],
+        [
+          1056,
+          311
+        ],
+        [
+          1062,
+          357
+        ]
+      ]
+    },
+    "pucpr__66": {
+      "camera_id": "pucpr",
+      "space_id": "66",
+      "source_sample_id": "pucpr_2012-09-12_063124_s66",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_66.png",
+      "polygon": [
+        [
+          1067,
+          358
+        ],
+        [
+          1059,
+          312
+        ],
+        [
+          1099,
+          304
+        ],
+        [
+          1113,
+          358
+        ]
+      ]
+    },
+    "pucpr__67": {
+      "camera_id": "pucpr",
+      "space_id": "67",
+      "source_sample_id": "pucpr_2012-09-28_181131_s67",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_67.png",
+      "polygon": [
+        [
+          127,
+          470
+        ],
+        [
+          150,
+          413
+        ],
+        [
+          185,
+          416
+        ],
+        [
+          167,
+          473
+        ]
+      ]
+    },
+    "pucpr__68": {
+      "camera_id": "pucpr",
+      "space_id": "68",
+      "source_sample_id": "pucpr_2012-10-13_143355_s68",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_68.png",
+      "polygon": [
+        [
+          165,
+          473
+        ],
+        [
+          184,
+          417
+        ],
+        [
+          223,
+          417
+        ],
+        [
+          211,
+          469
+        ]
+      ]
+    },
+    "pucpr__69": {
+      "camera_id": "pucpr",
+      "space_id": "69",
+      "source_sample_id": "pucpr_2012-10-13_100844_s69",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_69.png",
+      "polygon": [
+        [
+          211,
+          474
+        ],
+        [
+          222,
+          418
+        ],
+        [
+          268,
+          417
+        ],
+        [
+          253,
+          473
+        ]
+      ]
+    },
+    "pucpr__7": {
+      "camera_id": "pucpr",
+      "space_id": "7",
+      "source_sample_id": "pucpr_2012-09-12_065216_s7",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_7.png",
+      "polygon": [
+        [
+          505,
+          186
+        ],
+        [
+          535,
+          188
+        ],
+        [
+          530,
+          229
+        ],
+        [
+          500,
+          228
+        ]
+      ]
+    },
+    "pucpr__70": {
+      "camera_id": "pucpr",
+      "space_id": "70",
+      "source_sample_id": "pucpr_2012-10-13_171402_s70",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_70.png",
+      "polygon": [
+        [
+          254,
+          472
+        ],
+        [
+          266,
+          416
+        ],
+        [
+          307,
+          416
+        ],
+        [
+          295,
+          470
+        ]
+      ]
+    },
+    "pucpr__71": {
+      "camera_id": "pucpr",
+      "space_id": "71",
+      "source_sample_id": "pucpr_2012-10-13_142854_s71",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_71.png",
+      "polygon": [
+        [
+          295,
+          474
+        ],
+        [
+          306,
+          424
+        ],
+        [
+          349,
+          421
+        ],
+        [
+          327,
+          475
+        ]
+      ]
+    },
+    "pucpr__72": {
+      "camera_id": "pucpr",
+      "space_id": "72",
+      "source_sample_id": "pucpr_2012-10-14_172505_s72",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_72.png",
+      "polygon": [
+        [
+          362,
+          471
+        ],
+        [
+          371,
+          420
+        ],
+        [
+          412,
+          420
+        ],
+        [
+          400,
+          471
+        ]
+      ]
+    },
+    "pucpr__73": {
+      "camera_id": "pucpr",
+      "space_id": "73",
+      "source_sample_id": "pucpr_2012-10-13_103845_s73",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_73.png",
+      "polygon": [
+        [
+          405,
+          472
+        ],
+        [
+          408,
+          420
+        ],
+        [
+          457,
+          416
+        ],
+        [
+          447,
+          471
+        ]
+      ]
+    },
+    "pucpr__74": {
+      "camera_id": "pucpr",
+      "space_id": "74",
+      "source_sample_id": "pucpr_2012-10-14_133955_s74",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_74.png",
+      "polygon": [
+        [
+          446,
+          471
+        ],
+        [
+          458,
+          416
+        ],
+        [
+          508,
+          418
+        ],
+        [
+          490,
+          477
+        ]
+      ]
+    },
+    "pucpr__75": {
+      "camera_id": "pucpr",
+      "space_id": "75",
+      "source_sample_id": "pucpr_2012-10-14_103948_s75",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_75.png",
+      "polygon": [
+        [
+          492,
+          472
+        ],
+        [
+          509,
+          418
+        ],
+        [
+          545,
+          418
+        ],
+        [
+          535,
+          475
+        ]
+      ]
+    },
+    "pucpr__76": {
+      "camera_id": "pucpr",
+      "space_id": "76",
+      "source_sample_id": "pucpr_2012-09-12_061030_s76",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_76.png",
+      "polygon": [
+        [
+          535,
+          478
+        ],
+        [
+          542,
+          420
+        ],
+        [
+          588,
+          420
+        ],
+        [
+          578,
+          472
+        ]
+      ]
+    },
+    "pucpr__77": {
+      "camera_id": "pucpr",
+      "space_id": "77",
+      "source_sample_id": "pucpr_2012-10-13_092342_s77",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_77.png",
+      "polygon": [
+        [
+          580,
+          477
+        ],
+        [
+          584,
+          422
+        ],
+        [
+          626,
+          419
+        ],
+        [
+          625,
+          476
+        ]
+      ]
+    },
+    "pucpr__78": {
+      "camera_id": "pucpr",
+      "space_id": "78",
+      "source_sample_id": "pucpr_2012-10-28_072648_s78",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-28",
+      "ref_path": "models/references/pucpr__space_78.png",
+      "polygon": [
+        [
+          625,
+          481
+        ],
+        [
+          631,
+          425
+        ],
+        [
+          672,
+          418
+        ],
+        [
+          667,
+          471
+        ]
+      ]
+    },
+    "pucpr__79": {
+      "camera_id": "pucpr",
+      "space_id": "79",
+      "source_sample_id": "pucpr_2012-10-13_081839_s79",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_79.png",
+      "polygon": [
+        [
+          669,
+          475
+        ],
+        [
+          674,
+          419
+        ],
+        [
+          717,
+          421
+        ],
+        [
+          716,
+          470
+        ]
+      ]
+    },
+    "pucpr__8": {
+      "camera_id": "pucpr",
+      "space_id": "8",
+      "source_sample_id": "pucpr_2012-10-13_082340_s8",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_8.png",
+      "polygon": [
+        [
+          538,
+          186
+        ],
+        [
+          567,
+          186
+        ],
+        [
+          562,
+          232
+        ],
+        [
+          534,
+          232
+        ]
+      ]
+    },
+    "pucpr__80": {
+      "camera_id": "pucpr",
+      "space_id": "80",
+      "source_sample_id": "pucpr_2012-10-13_113847_s80",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_80.png",
+      "polygon": [
+        [
+          721,
+          479
+        ],
+        [
+          718,
+          418
+        ],
+        [
+          761,
+          417
+        ],
+        [
+          764,
+          472
+        ]
+      ]
+    },
+    "pucpr__81": {
+      "camera_id": "pucpr",
+      "space_id": "81",
+      "source_sample_id": "pucpr_2012-10-13_132352_s81",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_81.png",
+      "polygon": [
+        [
+          764,
+          475
+        ],
+        [
+          763,
+          422
+        ],
+        [
+          809,
+          417
+        ],
+        [
+          809,
+          476
+        ]
+      ]
+    },
+    "pucpr__82": {
+      "camera_id": "pucpr",
+      "space_id": "82",
+      "source_sample_id": "pucpr_2012-10-13_112847_s82",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_82.png",
+      "polygon": [
+        [
+          811,
+          477
+        ],
+        [
+          811,
+          423
+        ],
+        [
+          853,
+          421
+        ],
+        [
+          858,
+          480
+        ]
+      ]
+    },
+    "pucpr__83": {
+      "camera_id": "pucpr",
+      "space_id": "83",
+      "source_sample_id": "pucpr_2012-10-14_093945_s83",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_83.png",
+      "polygon": [
+        [
+          863,
+          482
+        ],
+        [
+          856,
+          423
+        ],
+        [
+          899,
+          422
+        ],
+        [
+          909,
+          480
+        ]
+      ]
+    },
+    "pucpr__84": {
+      "camera_id": "pucpr",
+      "space_id": "84",
+      "source_sample_id": "pucpr_2012-10-13_064335_s84",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_84.png",
+      "polygon": [
+        [
+          909,
+          480
+        ],
+        [
+          903,
+          425
+        ],
+        [
+          946,
+          421
+        ],
+        [
+          957,
+          479
+        ]
+      ]
+    },
+    "pucpr__85": {
+      "camera_id": "pucpr",
+      "space_id": "85",
+      "source_sample_id": "pucpr_2012-10-14_144958_s85",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_85.png",
+      "polygon": [
+        [
+          956,
+          476
+        ],
+        [
+          952,
+          423
+        ],
+        [
+          990,
+          418
+        ],
+        [
+          1004,
+          482
+        ]
+      ]
+    },
+    "pucpr__86": {
+      "camera_id": "pucpr",
+      "space_id": "86",
+      "source_sample_id": "pucpr_2012-10-13_100344_s86",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-13",
+      "ref_path": "models/references/pucpr__space_86.png",
+      "polygon": [
+        [
+          1009,
+          485
+        ],
+        [
+          997,
+          420
+        ],
+        [
+          1037,
+          419
+        ],
+        [
+          1054,
+          480
+        ]
+      ]
+    },
+    "pucpr__87": {
+      "camera_id": "pucpr",
+      "space_id": "87",
+      "source_sample_id": "pucpr_2012-10-28_181218_s87",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-28",
+      "ref_path": "models/references/pucpr__space_87.png",
+      "polygon": [
+        [
+          1056,
+          476
+        ],
+        [
+          1045,
+          422
+        ],
+        [
+          1080,
+          417
+        ],
+        [
+          1098,
+          481
+        ]
+      ]
+    },
+    "pucpr__88": {
+      "camera_id": "pucpr",
+      "space_id": "88",
+      "source_sample_id": "pucpr_2012-09-28_124616_s88",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_88.png",
+      "polygon": [
+        [
+          1102,
+          475
+        ],
+        [
+          1089,
+          426
+        ],
+        [
+          1128,
+          416
+        ],
+        [
+          1151,
+          479
+        ]
+      ]
+    },
+    "pucpr__89": {
+      "camera_id": "pucpr",
+      "space_id": "89",
+      "source_sample_id": "pucpr_2012-10-14_100946_s89",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_89.png",
+      "polygon": [
+        [
+          42,
+          555
+        ],
+        [
+          71,
+          501
+        ],
+        [
+          110,
+          506
+        ],
+        [
+          83,
+          555
+        ]
+      ]
+    },
+    "pucpr__9": {
+      "camera_id": "pucpr",
+      "space_id": "9",
+      "source_sample_id": "pucpr_2012-09-28_124616_s9",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_9.png",
+      "polygon": [
+        [
+          571,
+          186
+        ],
+        [
+          599,
+          184
+        ],
+        [
+          597,
+          230
+        ],
+        [
+          565,
+          230
+        ]
+      ]
+    },
+    "pucpr__90": {
+      "camera_id": "pucpr",
+      "space_id": "90",
+      "source_sample_id": "pucpr_2012-09-28_120614_s90",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_90.png",
+      "polygon": [
+        [
+          87,
+          558
+        ],
+        [
+          109,
+          500
+        ],
+        [
+          158,
+          502
+        ],
+        [
+          141,
+          561
+        ]
+      ]
+    },
+    "pucpr__91": {
+      "camera_id": "pucpr",
+      "space_id": "91",
+      "source_sample_id": "pucpr_2012-09-28_072601_s91",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_91.png",
+      "polygon": [
+        [
+          141,
+          559
+        ],
+        [
+          162,
+          501
+        ],
+        [
+          211,
+          501
+        ],
+        [
+          192,
+          563
+        ]
+      ]
+    },
+    "pucpr__92": {
+      "camera_id": "pucpr",
+      "space_id": "92",
+      "source_sample_id": "pucpr_2012-10-14_112950_s92",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-14",
+      "ref_path": "models/references/pucpr__space_92.png",
+      "polygon": [
+        [
+          188,
+          564
+        ],
+        [
+          207,
+          500
+        ],
+        [
+          264,
+          501
+        ],
+        [
+          242,
+          558
+        ]
+      ]
+    },
+    "pucpr__93": {
+      "camera_id": "pucpr",
+      "space_id": "93",
+      "source_sample_id": "pucpr_2012-09-28_160625_s93",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_93.png",
+      "polygon": [
+        [
+          246,
+          555
+        ],
+        [
+          260,
+          497
+        ],
+        [
+          315,
+          501
+        ],
+        [
+          298,
+          564
+        ]
+      ]
+    },
+    "pucpr__94": {
+      "camera_id": "pucpr",
+      "space_id": "94",
+      "source_sample_id": "pucpr_2012-09-28_132618_s94",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_94.png",
+      "polygon": [
+        [
+          295,
+          560
+        ],
+        [
+          311,
+          503
+        ],
+        [
+          363,
+          499
+        ],
+        [
+          352,
+          562
+        ]
+      ]
+    },
+    "pucpr__95": {
+      "camera_id": "pucpr",
+      "space_id": "95",
+      "source_sample_id": "pucpr_2012-09-12_065216_s95",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-12",
+      "ref_path": "models/references/pucpr__space_95.png",
+      "polygon": [
+        [
+          351,
+          558
+        ],
+        [
+          362,
+          503
+        ],
+        [
+          418,
+          501
+        ],
+        [
+          406,
+          558
+        ]
+      ]
+    },
+    "pucpr__96": {
+      "camera_id": "pucpr",
+      "space_id": "96",
+      "source_sample_id": "pucpr_2012-10-28_145210_s96",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-10-28",
+      "ref_path": "models/references/pucpr__space_96.png",
+      "polygon": [
+        [
+          408,
+          558
+        ],
+        [
+          419,
+          509
+        ],
+        [
+          475,
+          504
+        ],
+        [
+          460,
+          561
+        ]
+      ]
+    },
+    "pucpr__97": {
+      "camera_id": "pucpr",
+      "space_id": "97",
+      "source_sample_id": "pucpr_2012-09-28_090605_s97",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_97.png",
+      "polygon": [
+        [
+          461,
+          567
+        ],
+        [
+          473,
+          510
+        ],
+        [
+          527,
+          507
+        ],
+        [
+          517,
+          563
+        ]
+      ]
+    },
+    "pucpr__98": {
+      "camera_id": "pucpr",
+      "space_id": "98",
+      "source_sample_id": "pucpr_2012-09-28_080602_s98",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_98.png",
+      "polygon": [
+        [
+          518,
+          563
+        ],
+        [
+          526,
+          504
+        ],
+        [
+          581,
+          506
+        ],
+        [
+          574,
+          561
+        ]
+      ]
+    },
+    "pucpr__99": {
+      "camera_id": "pucpr",
+      "space_id": "99",
+      "source_sample_id": "pucpr_2012-09-28_074101_s99",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-09-28",
+      "ref_path": "models/references/pucpr__space_99.png",
+      "polygon": [
+        [
+          576,
+          566
+        ],
+        [
+          581,
+          505
+        ],
+        [
+          629,
+          506
+        ],
+        [
+          624,
+          567
+        ]
+      ]
+    },
+    "ufpr04__1": {
+      "camera_id": "ufpr04",
+      "space_id": "1",
+      "source_sample_id": "ufpr04_2012-12-22_130509_s1",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_1.png",
+      "polygon": [
+        [
+          720,
+          549
+        ],
+        [
+          805,
+          665
+        ],
+        [
+          715,
+          698
+        ],
+        [
+          644,
+          582
+        ]
+      ]
+    },
+    "ufpr04__10": {
+      "camera_id": "ufpr04",
+      "space_id": "10",
+      "source_sample_id": "ufpr04_2012-12-22_112007_s10",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_10.png",
+      "polygon": [
+        [
+          618,
+          563
+        ],
+        [
+          648,
+          630
+        ],
+        [
+          485,
+          685
+        ],
+        [
+          470,
+          603
+        ]
+      ]
+    },
+    "ufpr04__11": {
+      "camera_id": "ufpr04",
+      "space_id": "11",
+      "source_sample_id": "ufpr04_2012-12-22_125509_s11",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_11.png",
+      "polygon": [
+        [
+          776,
+          281
+        ],
+        [
+          797,
+          317
+        ],
+        [
+          698,
+          348
+        ],
+        [
+          678,
+          310
+        ]
+      ]
+    },
+    "ufpr04__12": {
+      "camera_id": "ufpr04",
+      "space_id": "12",
+      "source_sample_id": "ufpr04_2012-12-22_191516_s12",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_12.png",
+      "polygon": [
+        [
+          808,
+          242
+        ],
+        [
+          827,
+          273
+        ],
+        [
+          725,
+          299
+        ],
+        [
+          711,
+          262
+        ]
+      ]
+    },
+    "ufpr04__13": {
+      "camera_id": "ufpr04",
+      "space_id": "13",
+      "source_sample_id": "ufpr04_2012-12-22_153512_s13",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_13.png",
+      "polygon": [
+        [
+          834,
+          198
+        ],
+        [
+          853,
+          233
+        ],
+        [
+          751,
+          254
+        ],
+        [
+          736,
+          214
+        ]
+      ]
+    },
+    "ufpr04__14": {
+      "camera_id": "ufpr04",
+      "space_id": "14",
+      "source_sample_id": "ufpr04_2012-12-15_123508_s14",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_14.png",
+      "polygon": [
+        [
+          848,
+          168
+        ],
+        [
+          868,
+          201
+        ],
+        [
+          771,
+          213
+        ],
+        [
+          760,
+          186
+        ]
+      ]
+    },
+    "ufpr04__15": {
+      "camera_id": "ufpr04",
+      "space_id": "15",
+      "source_sample_id": "ufpr04_2012-12-22_113507_s15",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_15.png",
+      "polygon": [
+        [
+          876,
+          142
+        ],
+        [
+          885,
+          174
+        ],
+        [
+          806,
+          179
+        ],
+        [
+          798,
+          150
+        ]
+      ]
+    },
+    "ufpr04__16": {
+      "camera_id": "ufpr04",
+      "space_id": "16",
+      "source_sample_id": "ufpr04_2012-12-22_105506_s16",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_16.png",
+      "polygon": [
+        [
+          403,
+          250
+        ],
+        [
+          438,
+          300
+        ],
+        [
+          386,
+          327
+        ],
+        [
+          361,
+          267
+        ]
+      ]
+    },
+    "ufpr04__17": {
+      "camera_id": "ufpr04",
+      "space_id": "17",
+      "source_sample_id": "ufpr04_2012-12-15_152512_s17",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_17.png",
+      "polygon": [
+        [
+          456,
+          213
+        ],
+        [
+          486,
+          262
+        ],
+        [
+          438,
+          280
+        ],
+        [
+          408,
+          231
+        ]
+      ]
+    },
+    "ufpr04__18": {
+      "camera_id": "ufpr04",
+      "space_id": "18",
+      "source_sample_id": "ufpr04_2012-12-15_142511_s18",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_18.png",
+      "polygon": [
+        [
+          501,
+          179
+        ],
+        [
+          534,
+          221
+        ],
+        [
+          492,
+          246
+        ],
+        [
+          458,
+          201
+        ]
+      ]
+    },
+    "ufpr04__19": {
+      "camera_id": "ufpr04",
+      "space_id": "19",
+      "source_sample_id": "ufpr04_2013-01-19_193015_s19",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-01-19",
+      "ref_path": "models/references/ufpr04__space_19.png",
+      "polygon": [
+        [
+          450,
+          189
+        ],
+        [
+          491,
+          217
+        ],
+        [
+          451,
+          246
+        ],
+        [
+          413,
+          211
+        ]
+      ]
+    },
+    "ufpr04__2": {
+      "camera_id": "ufpr04",
+      "space_id": "2",
+      "source_sample_id": "ufpr04_2012-12-22_155012_s2",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_2.png",
+      "polygon": [
+        [
+          769,
+          451
+        ],
+        [
+          849,
+          534
+        ],
+        [
+          789,
+          586
+        ],
+        [
+          701,
+          489
+        ]
+      ]
+    },
+    "ufpr04__20": {
+      "camera_id": "ufpr04",
+      "space_id": "20",
+      "source_sample_id": "ufpr04_2012-12-15_081503_s20",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_20.png",
+      "polygon": [
+        [
+          570,
+          120
+        ],
+        [
+          606,
+          153
+        ],
+        [
+          566,
+          176
+        ],
+        [
+          530,
+          145
+        ]
+      ]
+    },
+    "ufpr04__21": {
+      "camera_id": "ufpr04",
+      "space_id": "21",
+      "source_sample_id": "ufpr04_2012-12-15_151512_s21",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_21.png",
+      "polygon": [
+        [
+          600,
+          99
+        ],
+        [
+          635,
+          131
+        ],
+        [
+          601,
+          150
+        ],
+        [
+          563,
+          120
+        ]
+      ]
+    },
+    "ufpr04__22": {
+      "camera_id": "ufpr04",
+      "space_id": "22",
+      "source_sample_id": "ufpr04_2012-12-22_200517_s22",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_22.png",
+      "polygon": [
+        [
+          242,
+          275
+        ],
+        [
+          272,
+          349
+        ],
+        [
+          204,
+          364
+        ],
+        [
+          189,
+          297
+        ]
+      ]
+    },
+    "ufpr04__23": {
+      "camera_id": "ufpr04",
+      "space_id": "23",
+      "source_sample_id": "ufpr04_2012-12-15_084504_s23",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_23.png",
+      "polygon": [
+        [
+          306,
+          241
+        ],
+        [
+          334,
+          297
+        ],
+        [
+          278,
+          314
+        ],
+        [
+          252,
+          254
+        ]
+      ]
+    },
+    "ufpr04__24": {
+      "camera_id": "ufpr04",
+      "space_id": "24",
+      "source_sample_id": "ufpr04_2012-12-22_124008_s24",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_24.png",
+      "polygon": [
+        [
+          365,
+          203
+        ],
+        [
+          391,
+          257
+        ],
+        [
+          339,
+          272
+        ],
+        [
+          316,
+          227
+        ]
+      ]
+    },
+    "ufpr04__25": {
+      "camera_id": "ufpr04",
+      "space_id": "25",
+      "source_sample_id": "ufpr04_2013-01-16_110506_s25",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-01-16",
+      "ref_path": "models/references/ufpr04__space_25.png",
+      "polygon": [
+        [
+          326,
+          209
+        ],
+        [
+          358,
+          258
+        ],
+        [
+          302,
+          275
+        ],
+        [
+          275,
+          229
+        ]
+      ]
+    },
+    "ufpr04__26": {
+      "camera_id": "ufpr04",
+      "space_id": "26",
+      "source_sample_id": "ufpr04_2012-12-15_090004_s26",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_26.png",
+      "polygon": [
+        [
+          449,
+          140
+        ],
+        [
+          480,
+          188
+        ],
+        [
+          440,
+          201
+        ],
+        [
+          410,
+          158
+        ]
+      ]
+    },
+    "ufpr04__27": {
+      "camera_id": "ufpr04",
+      "space_id": "27",
+      "source_sample_id": "ufpr04_2012-12-16_112507_s27",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-16",
+      "ref_path": "models/references/ufpr04__space_27.png",
+      "polygon": [
+        [
+          482,
+          118
+        ],
+        [
+          522,
+          156
+        ],
+        [
+          479,
+          175
+        ],
+        [
+          450,
+          133
+        ]
+      ]
+    },
+    "ufpr04__28": {
+      "camera_id": "ufpr04",
+      "space_id": "28",
+      "source_sample_id": "ufpr04_2012-12-15_081503_s28",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_28.png",
+      "polygon": [
+        [
+          528,
+          98
+        ],
+        [
+          554,
+          129
+        ],
+        [
+          525,
+          148
+        ],
+        [
+          491,
+          110
+        ]
+      ]
+    },
+    "ufpr04__3": {
+      "camera_id": "ufpr04",
+      "space_id": "3",
+      "source_sample_id": "ufpr04_2012-12-22_195017_s3",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_3.png",
+      "polygon": [
+        [
+          806,
+          399
+        ],
+        [
+          879,
+          466
+        ],
+        [
+          823,
+          499
+        ],
+        [
+          747,
+          425
+        ]
+      ]
+    },
+    "ufpr04__4": {
+      "camera_id": "ufpr04",
+      "space_id": "4",
+      "source_sample_id": "ufpr04_2013-01-16_080003_s4",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-01-16",
+      "ref_path": "models/references/ufpr04__space_4.png",
+      "polygon": [
+        [
+          754,
+          367
+        ],
+        [
+          824,
+          423
+        ],
+        [
+          781,
+          458
+        ],
+        [
+          701,
+          395
+        ]
+      ]
+    },
+    "ufpr04__5": {
+      "camera_id": "ufpr04",
+      "space_id": "5",
+      "source_sample_id": "ufpr04_2012-12-22_103006_s5",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_5.png",
+      "polygon": [
+        [
+          850,
+          282
+        ],
+        [
+          918,
+          322
+        ],
+        [
+          891,
+          368
+        ],
+        [
+          810,
+          311
+        ]
+      ]
+    },
+    "ufpr04__6": {
+      "camera_id": "ufpr04",
+      "space_id": "6",
+      "source_sample_id": "ufpr04_2012-12-22_103506_s6",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-22",
+      "ref_path": "models/references/ufpr04__space_6.png",
+      "polygon": [
+        [
+          863,
+          231
+        ],
+        [
+          938,
+          271
+        ],
+        [
+          909,
+          309
+        ],
+        [
+          832,
+          262
+        ]
+      ]
+    },
+    "ufpr04__7": {
+      "camera_id": "ufpr04",
+      "space_id": "7",
+      "source_sample_id": "ufpr04_2012-12-15_085504_s7",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_7.png",
+      "polygon": [
+        [
+          884,
+          194
+        ],
+        [
+          956,
+          231
+        ],
+        [
+          928,
+          265
+        ],
+        [
+          851,
+          221
+        ]
+      ]
+    },
+    "ufpr04__8": {
+      "camera_id": "ufpr04",
+      "space_id": "8",
+      "source_sample_id": "ufpr04_2012-12-15_161013_s8",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2012-12-15",
+      "ref_path": "models/references/ufpr04__space_8.png",
+      "polygon": [
+        [
+          904,
+          166
+        ],
+        [
+          978,
+          200
+        ],
+        [
+          951,
+          226
+        ],
+        [
+          874,
+          189
+        ]
+      ]
+    },
+    "ufpr04__9": {
+      "camera_id": "ufpr04",
+      "space_id": "9",
+      "source_sample_id": "ufpr04_2013-01-19_092504_s9",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-01-19",
+      "ref_path": "models/references/ufpr04__space_9.png",
+      "polygon": [
+        [
+          852,
+          174
+        ],
+        [
+          902,
+          193
+        ],
+        [
+          890,
+          222
+        ],
+        [
+          810,
+          192
+        ]
+      ]
+    },
+    "ufpr05__1": {
+      "camera_id": "ufpr05",
+      "space_id": "1",
+      "source_sample_id": "ufpr05_2013-03-17_152511_s1",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_1.png",
+      "polygon": [
+        [
+          608,
+          613
+        ],
+        [
+          741,
+          654
+        ],
+        [
+          775,
+          582
+        ],
+        [
+          608,
+          526
+        ]
+      ]
+    },
+    "ufpr05__10": {
+      "camera_id": "ufpr05",
+      "space_id": "10",
+      "source_sample_id": "ufpr05_2013-03-10_070501_s10",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "sunny",
+      "source_capture_date": "2013-03-10",
+      "ref_path": "models/references/ufpr05__space_10.png",
+      "polygon": [
+        [
+          278,
+          90
+        ],
+        [
+          349,
+          97
+        ],
+        [
+          364,
+          65
+        ],
+        [
+          287,
+          51
+        ]
+      ]
+    },
+    "ufpr05__11": {
+      "camera_id": "ufpr05",
+      "space_id": "11",
+      "source_sample_id": "ufpr05_2013-02-23_085503_s11",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "sunny",
+      "source_capture_date": "2013-02-23",
+      "ref_path": "models/references/ufpr05__space_11.png",
+      "polygon": [
+        [
+          752,
+          478
+        ],
+        [
+          730,
+          540
+        ],
+        [
+          848,
+          570
+        ],
+        [
+          865,
+          499
+        ]
+      ]
+    },
+    "ufpr05__12": {
+      "camera_id": "ufpr05",
+      "space_id": "12",
+      "source_sample_id": "ufpr05_2013-03-17_143009_s12",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_12.png",
+      "polygon": [
+        [
+          634,
+          450
+        ],
+        [
+          755,
+          485
+        ],
+        [
+          776,
+          421
+        ],
+        [
+          656,
+          397
+        ]
+      ]
+    },
+    "ufpr05__13": {
+      "camera_id": "ufpr05",
+      "space_id": "13",
+      "source_sample_id": "ufpr05_2013-03-17_175013_s13",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_13.png",
+      "polygon": [
+        [
+          603,
+          381
+        ],
+        [
+          703,
+          402
+        ],
+        [
+          724,
+          347
+        ],
+        [
+          619,
+          324
+        ]
+      ]
+    },
+    "ufpr05__14": {
+      "camera_id": "ufpr05",
+      "space_id": "14",
+      "source_sample_id": "ufpr05_2013-04-13_105505_s14",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-04-13",
+      "ref_path": "models/references/ufpr05__space_14.png",
+      "polygon": [
+        [
+          543,
+          317
+        ],
+        [
+          651,
+          334
+        ],
+        [
+          673,
+          284
+        ],
+        [
+          570,
+          264
+        ]
+      ]
+    },
+    "ufpr05__15": {
+      "camera_id": "ufpr05",
+      "space_id": "15",
+      "source_sample_id": "ufpr05_2013-02-23_095504_s15",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "sunny",
+      "source_capture_date": "2013-02-23",
+      "ref_path": "models/references/ufpr05__space_15.png",
+      "polygon": [
+        [
+          508,
+          263
+        ],
+        [
+          610,
+          277
+        ],
+        [
+          630,
+          233
+        ],
+        [
+          522,
+          216
+        ]
+      ]
+    },
+    "ufpr05__16": {
+      "camera_id": "ufpr05",
+      "space_id": "16",
+      "source_sample_id": "ufpr05_2013-03-17_075002_s16",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_16.png",
+      "polygon": [
+        [
+          473,
+          210
+        ],
+        [
+          566,
+          225
+        ],
+        [
+          589,
+          184
+        ],
+        [
+          484,
+          167
+        ]
+      ]
+    },
+    "ufpr05__17": {
+      "camera_id": "ufpr05",
+      "space_id": "17",
+      "source_sample_id": "ufpr05_2013-03-15_073001_s17",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-15",
+      "ref_path": "models/references/ufpr05__space_17.png",
+      "polygon": [
+        [
+          445,
+          172
+        ],
+        [
+          519,
+          181
+        ],
+        [
+          544,
+          154
+        ],
+        [
+          461,
+          132
+        ]
+      ]
+    },
+    "ufpr05__18": {
+      "camera_id": "ufpr05",
+      "space_id": "18",
+      "source_sample_id": "ufpr05_2013-03-17_145510_s18",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_18.png",
+      "polygon": [
+        [
+          404,
+          130
+        ],
+        [
+          490,
+          143
+        ],
+        [
+          515,
+          112
+        ],
+        [
+          430,
+          88
+        ]
+      ]
+    },
+    "ufpr05__19": {
+      "camera_id": "ufpr05",
+      "space_id": "19",
+      "source_sample_id": "ufpr05_2013-03-17_063000_s19",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_19.png",
+      "polygon": [
+        [
+          383,
+          95
+        ],
+        [
+          447,
+          105
+        ],
+        [
+          472,
+          78
+        ],
+        [
+          394,
+          65
+        ]
+      ]
+    },
+    "ufpr05__2": {
+      "camera_id": "ufpr05",
+      "space_id": "2",
+      "source_sample_id": "ufpr05_2013-03-17_093504_s2",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_2.png",
+      "polygon": [
+        [
+          542,
+          508
+        ],
+        [
+          671,
+          539
+        ],
+        [
+          695,
+          480
+        ],
+        [
+          547,
+          439
+        ]
+      ]
+    },
+    "ufpr05__20": {
+      "camera_id": "ufpr05",
+      "space_id": "20",
+      "source_sample_id": "ufpr05_2013-03-12_070001_s20",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-12",
+      "ref_path": "models/references/ufpr05__space_20.png",
+      "polygon": [
+        [
+          349,
+          64
+        ],
+        [
+          420,
+          76
+        ],
+        [
+          438,
+          46
+        ],
+        [
+          364,
+          35
+        ]
+      ]
+    },
+    "ufpr05__21": {
+      "camera_id": "ufpr05",
+      "space_id": "21",
+      "source_sample_id": "ufpr05_2013-03-17_075502_s21",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_21.png",
+      "polygon": [
+        [
+          1179,
+          354
+        ],
+        [
+          1181,
+          421
+        ],
+        [
+          1083,
+          413
+        ],
+        [
+          1087,
+          341
+        ]
+      ]
+    },
+    "ufpr05__22": {
+      "camera_id": "ufpr05",
+      "space_id": "22",
+      "source_sample_id": "ufpr05_2013-02-23_152509_s22",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "sunny",
+      "source_capture_date": "2013-02-23",
+      "ref_path": "models/references/ufpr05__space_22.png",
+      "polygon": [
+        [
+          1015,
+          271
+        ],
+        [
+          1005,
+          333
+        ],
+        [
+          1078,
+          351
+        ],
+        [
+          1085,
+          280
+        ]
+      ]
+    },
+    "ufpr05__23": {
+      "camera_id": "ufpr05",
+      "space_id": "23",
+      "source_sample_id": "ufpr05_2013-02-24_081002_s23",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "sunny",
+      "source_capture_date": "2013-02-24",
+      "ref_path": "models/references/ufpr05__space_23.png",
+      "polygon": [
+        [
+          945,
+          223
+        ],
+        [
+          1013,
+          236
+        ],
+        [
+          1005,
+          307
+        ],
+        [
+          935,
+          294
+        ]
+      ]
+    },
+    "ufpr05__24": {
+      "camera_id": "ufpr05",
+      "space_id": "24",
+      "source_sample_id": "ufpr05_2013-03-18_072001_s24",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-18",
+      "ref_path": "models/references/ufpr05__space_24.png",
+      "polygon": [
+        [
+          881,
+          183
+        ],
+        [
+          863,
+          242
+        ],
+        [
+          930,
+          253
+        ],
+        [
+          946,
+          189
+        ]
+      ]
+    },
+    "ufpr05__25": {
+      "camera_id": "ufpr05",
+      "space_id": "25",
+      "source_sample_id": "ufpr05_2013-04-13_142009_s25",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-04-13",
+      "ref_path": "models/references/ufpr05__space_25.png",
+      "polygon": [
+        [
+          824,
+          137
+        ],
+        [
+          801,
+          191
+        ],
+        [
+          866,
+          205
+        ],
+        [
+          884,
+          151
+        ]
+      ]
+    },
+    "ufpr05__26": {
+      "camera_id": "ufpr05",
+      "space_id": "26",
+      "source_sample_id": "ufpr05_2013-03-17_094004_s26",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_26.png",
+      "polygon": [
+        [
+          778,
+          104
+        ],
+        [
+          760,
+          156
+        ],
+        [
+          806,
+          172
+        ],
+        [
+          832,
+          116
+        ]
+      ]
+    },
+    "ufpr05__27": {
+      "camera_id": "ufpr05",
+      "space_id": "27",
+      "source_sample_id": "ufpr05_2013-03-17_135009_s27",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_27.png",
+      "polygon": [
+        [
+          734,
+          71
+        ],
+        [
+          709,
+          111
+        ],
+        [
+          756,
+          130
+        ],
+        [
+          784,
+          86
+        ]
+      ]
+    },
+    "ufpr05__28": {
+      "camera_id": "ufpr05",
+      "space_id": "28",
+      "source_sample_id": "ufpr05_2013-03-15_120007_s28",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-15",
+      "ref_path": "models/references/ufpr05__space_28.png",
+      "polygon": [
+        [
+          693,
+          45
+        ],
+        [
+          670,
+          86
+        ],
+        [
+          710,
+          106
+        ],
+        [
+          745,
+          51
+        ]
+      ]
+    },
+    "ufpr05__29": {
+      "camera_id": "ufpr05",
+      "space_id": "29",
+      "source_sample_id": "ufpr05_2013-03-17_095004_s29",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_29.png",
+      "polygon": [
+        [
+          654,
+          10
+        ],
+        [
+          629,
+          54
+        ],
+        [
+          676,
+          77
+        ],
+        [
+          703,
+          25
+        ]
+      ]
+    },
+    "ufpr05__3": {
+      "camera_id": "ufpr05",
+      "space_id": "3",
+      "source_sample_id": "ufpr05_2013-04-13_101504_s3",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-04-13",
+      "ref_path": "models/references/ufpr05__space_3.png",
+      "polygon": [
+        [
+          491,
+          434
+        ],
+        [
+          606,
+          456
+        ],
+        [
+          626,
+          403
+        ],
+        [
+          492,
+          366
+        ]
+      ]
+    },
+    "ufpr05__30": {
+      "camera_id": "ufpr05",
+      "space_id": "30",
+      "source_sample_id": "ufpr05_2013-03-18_065001_s30",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-18",
+      "ref_path": "models/references/ufpr05__space_30.png",
+      "polygon": [
+        [
+          1141,
+          292
+        ],
+        [
+          1139,
+          334
+        ],
+        [
+          1246,
+          362
+        ],
+        [
+          1260,
+          297
+        ]
+      ]
+    },
+    "ufpr05__31": {
+      "camera_id": "ufpr05",
+      "space_id": "31",
+      "source_sample_id": "ufpr05_2013-03-17_111506_s31",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_31.png",
+      "polygon": [
+        [
+          1065,
+          276
+        ],
+        [
+          1159,
+          296
+        ],
+        [
+          1169,
+          244
+        ],
+        [
+          1068,
+          231
+        ]
+      ]
+    },
+    "ufpr05__32": {
+      "camera_id": "ufpr05",
+      "space_id": "32",
+      "source_sample_id": "ufpr05_2013-04-13_103005_s32",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-04-13",
+      "ref_path": "models/references/ufpr05__space_32.png",
+      "polygon": [
+        [
+          997,
+          185
+        ],
+        [
+          992,
+          228
+        ],
+        [
+          1101,
+          240
+        ],
+        [
+          1105,
+          192
+        ]
+      ]
+    },
+    "ufpr05__33": {
+      "camera_id": "ufpr05",
+      "space_id": "33",
+      "source_sample_id": "ufpr05_2013-04-13_103005_s33",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-04-13",
+      "ref_path": "models/references/ufpr05__space_33.png",
+      "polygon": [
+        [
+          929,
+          140
+        ],
+        [
+          927,
+          180
+        ],
+        [
+          1026,
+          191
+        ],
+        [
+          1028,
+          142
+        ]
+      ]
+    },
+    "ufpr05__34": {
+      "camera_id": "ufpr05",
+      "space_id": "34",
+      "source_sample_id": "ufpr05_2013-03-15_175514_s34",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-15",
+      "ref_path": "models/references/ufpr05__space_34.png",
+      "polygon": [
+        [
+          868,
+          106
+        ],
+        [
+          867,
+          142
+        ],
+        [
+          953,
+          150
+        ],
+        [
+          955,
+          105
+        ]
+      ]
+    },
+    "ufpr05__35": {
+      "camera_id": "ufpr05",
+      "space_id": "35",
+      "source_sample_id": "ufpr05_2013-04-13_162011_s35",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-04-13",
+      "ref_path": "models/references/ufpr05__space_35.png",
+      "polygon": [
+        [
+          819,
+          68
+        ],
+        [
+          819,
+          111
+        ],
+        [
+          909,
+          116
+        ],
+        [
+          916,
+          73
+        ]
+      ]
+    },
+    "ufpr05__36": {
+      "camera_id": "ufpr05",
+      "space_id": "36",
+      "source_sample_id": "ufpr05_2013-03-15_065501_s36",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-15",
+      "ref_path": "models/references/ufpr05__space_36.png",
+      "polygon": [
+        [
+          778,
+          44
+        ],
+        [
+          779,
+          81
+        ],
+        [
+          856,
+          84
+        ],
+        [
+          857,
+          43
+        ]
+      ]
+    },
+    "ufpr05__37": {
+      "camera_id": "ufpr05",
+      "space_id": "37",
+      "source_sample_id": "ufpr05_2013-03-17_084003_s37",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_37.png",
+      "polygon": [
+        [
+          733,
+          14
+        ],
+        [
+          732,
+          51
+        ],
+        [
+          816,
+          53
+        ],
+        [
+          821,
+          12
+        ]
+      ]
+    },
+    "ufpr05__38": {
+      "camera_id": "ufpr05",
+      "space_id": "38",
+      "source_sample_id": "ufpr05_2013-03-18_181014_s38",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-18",
+      "ref_path": "models/references/ufpr05__space_38.png",
+      "polygon": [
+        [
+          1125,
+          91
+        ],
+        [
+          1123,
+          149
+        ],
+        [
+          1182,
+          153
+        ],
+        [
+          1181,
+          84
+        ]
+      ]
+    },
+    "ufpr05__39": {
+      "camera_id": "ufpr05",
+      "space_id": "39",
+      "source_sample_id": "ufpr05_2013-03-17_074502_s39",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_39.png",
+      "polygon": [
+        [
+          1059,
+          57
+        ],
+        [
+          1057,
+          105
+        ],
+        [
+          1118,
+          113
+        ],
+        [
+          1118,
+          56
+        ]
+      ]
+    },
+    "ufpr05__4": {
+      "camera_id": "ufpr05",
+      "space_id": "4",
+      "source_sample_id": "ufpr05_2013-03-17_140509_s4",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_4.png",
+      "polygon": [
+        [
+          453,
+          369
+        ],
+        [
+          543,
+          386
+        ],
+        [
+          573,
+          334
+        ],
+        [
+          446,
+          304
+        ]
+      ]
+    },
+    "ufpr05__40": {
+      "camera_id": "ufpr05",
+      "space_id": "40",
+      "source_sample_id": "ufpr05_2013-03-17_102505_s40",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_40.png",
+      "polygon": [
+        [
+          1005,
+          39
+        ],
+        [
+          1000,
+          81
+        ],
+        [
+          1058,
+          88
+        ],
+        [
+          1064,
+          33
+        ]
+      ]
+    },
+    "ufpr05__5": {
+      "camera_id": "ufpr05",
+      "space_id": "5",
+      "source_sample_id": "ufpr05_2013-03-20_071001_s5",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-20",
+      "ref_path": "models/references/ufpr05__space_5.png",
+      "polygon": [
+        [
+          408,
+          300
+        ],
+        [
+          508,
+          316
+        ],
+        [
+          524,
+          278
+        ],
+        [
+          411,
+          252
+        ]
+      ]
+    },
+    "ufpr05__6": {
+      "camera_id": "ufpr05",
+      "space_id": "6",
+      "source_sample_id": "ufpr05_2013-03-15_074002_s6",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-15",
+      "ref_path": "models/references/ufpr05__space_6.png",
+      "polygon": [
+        [
+          384,
+          250
+        ],
+        [
+          465,
+          263
+        ],
+        [
+          497,
+          222
+        ],
+        [
+          390,
+          198
+        ]
+      ]
+    },
+    "ufpr05__7": {
+      "camera_id": "ufpr05",
+      "space_id": "7",
+      "source_sample_id": "ufpr05_2013-03-17_174513_s7",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-03-17",
+      "ref_path": "models/references/ufpr05__space_7.png",
+      "polygon": [
+        [
+          343,
+          199
+        ],
+        [
+          435,
+          211
+        ],
+        [
+          450,
+          181
+        ],
+        [
+          343,
+          156
+        ]
+      ]
+    },
+    "ufpr05__8": {
+      "camera_id": "ufpr05",
+      "space_id": "8",
+      "source_sample_id": "ufpr05_2013-04-13_094504_s8",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-04-13",
+      "ref_path": "models/references/ufpr05__space_8.png",
+      "polygon": [
+        [
+          316,
+          159
+        ],
+        [
+          398,
+          169
+        ],
+        [
+          413,
+          137
+        ],
+        [
+          324,
+          113
+        ]
+      ]
+    },
+    "ufpr05__9": {
+      "camera_id": "ufpr05",
+      "space_id": "9",
+      "source_sample_id": "ufpr05_2013-04-14_072001_s9",
+      "source_split": "train",
+      "source_label": 0,
+      "source_weather": "cloudy",
+      "source_capture_date": "2013-04-14",
+      "ref_path": "models/references/ufpr05__space_9.png",
+      "polygon": [
+        [
+          301,
+          121
+        ],
+        [
+          375,
+          130
+        ],
+        [
+          393,
+          105
+        ],
+        [
+          310,
+          84
+        ]
+      ]
+    }
+  }
+}

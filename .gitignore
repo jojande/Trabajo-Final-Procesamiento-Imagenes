@@ -1,0 +1,35 @@
+# Entornos virtuales y caches de Python / Jupyter
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Dataset comprimido original (4.6 GB) y material de teoria del curso (196 MB)
+PKLot.tar.gz
+teoria/
+
+# Artefactos intermedios o masivos de data/ regenerables desde PKLot.tar.gz
+# (Se conservan data/manifest.csv y data/archive_audit.json para trazabilidad del split)
+data/inventory.csv
+data/annotations.jsonl
+data/exclusions.csv
+data/manifest_provisional.csv
+data/crops/
+
+# Pruebas rapidas aisladas y copia duplicada de verificacion del notebook
+experiments/
+proyecto_final_verificado.ipynb
+
+# Archivos temporales y del sistema operativo
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+#Otros
+Trabajo final - Procesamiento de Imágenes 2026-2.pdf
+Proyecto_Final_Procesamiento_Imagenes_Estacionamientos.md

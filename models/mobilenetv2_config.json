@@ -1,0 +1,20 @@
+{
+  "architecture": "MobileNetV2",
+  "weights": "imagenet",
+  "input_size": [
+    224,
+    224
+  ],
+  "batch_size": 16,
+  "max_epochs": 20,
+  "learning_rate": 0.001,
+  "threshold": 0.5,
+  "seed": 42,
+  "finetuning_enabled": false,
+  "class_weight": null,
+  "epochs_ran": 20,
+  "best_epoch": 18,
+  "best_val_loss": 0.008883536793291569,
+  "best_val_f1_occupied": 0.9959946595460614,
+  "train_seconds": 1096.213
+}

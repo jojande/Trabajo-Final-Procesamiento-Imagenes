@@ -1,0 +1,37 @@
+{
+  "profile": "final",
+  "seed": 42,
+  "target_samples": 5000,
+  "classical_method": "5B_empty_reference",
+  "batch_size": 16,
+  "max_epochs": 20,
+  "cnn_input_size": [
+    224,
+    224
+  ],
+  "classical_input_size": [
+    64,
+    64
+  ],
+  "crop_policy": "bounding_box_with_common_black_polygon_mask_no_clipping",
+  "archive_sha256": "e89bbc1dc735298c478688d50c7a682fb3b0076a87b6634923132709f2d2fa9b",
+  "manifest_sha256": "a16dce05dad38a7018161dae43928cedf43398af5c7c5a2698b75cb24f187aea",
+  "selection_info": {
+    "best_search_score": 469.8152,
+    "target_samples_requested": 5000,
+    "selected_main_counts": {
+      "train": 3500,
+      "val": 750,
+      "test": 750
+    },
+    "calibration_extra_train_count": 0,
+    "excluded_spaces_without_train_free_ref": [],
+    "balanced_sampling_note": "La muestra busca equilibrio por (split, weather, label); un test balanceado representa esta muestra experimental controlada, no la prevalencia natural del estacionamiento."
+  },
+  "materialize_seconds": 51.36,
+  "final_split_counts": {
+    "train": 3500,
+    "test": 750,
+    "val": 750
+  }
+}

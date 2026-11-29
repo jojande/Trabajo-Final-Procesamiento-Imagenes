@@ -1,0 +1,24 @@
+{
+  "total_members": 721277,
+  "regular_files": 720687,
+  "ignored_segmented_files": 695851,
+  "unsafe_or_nonregular": 0,
+  "jpg_originals": 12219,
+  "xml_originals": 12218,
+  "total_internal_bytes": 5516598854,
+  "licence_text": "This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.",
+  "readme_text": "Folder \"PKLot\" -> The original PKLot database containing the images and xml descriptors\nFolder \"PKLotSegmented\" -> The PKLot database segmented in individual parking spaces\nFile \"PklotInfo.pdf\" -> The PKLot description, including the segmentation method employed for creating the images contained in the folder \"PKLotSegmented\"",
+  "paired_images": 12218,
+  "valid_spaces": 669469,
+  "exclusions_count": 33836,
+  "camera_mapping": {
+    "ufpr04": "UFPR04",
+    "ufpr05": "UFPR05",
+    "pucpr": "PUCPR"
+  },
+  "scan_seconds": 56.077,
+  "archive_size_bytes": 4898276304,
+  "archive_mtime_ns": 1795986878196012020,
+  "archive_sha256": "e89bbc1dc735298c478688d50c7a682fb3b0076a87b6634923132709f2d2fa9b",
+  "sha256_seconds": 2.998
+}
