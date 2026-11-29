@@ -18,11 +18,8 @@ Comparar un método clásico de procesamiento de imágenes implementado con Open
 
 ```text
 .
-├── proyecto_final.ipynb                                      # Notebook principal ejecutado (48 celdas: 25 Markdown + 23 código)
+├── proyecto_final.ipynb                                      # Notebook principal ejecutado 
 ├── requirements.txt                                          # Dependencias validadas en Python 3.12
-├── guia.md                                                   # Plan de implementación y contratos de datos/funciones
-├── Proyecto_Final_Procesamiento_Imagenes_Estacionamientos.md # Propuesta técnica del proyecto
-├── Trabajo final - Procesamiento de Imágenes 2026-2.pdf       # Enunciado oficial y rúbrica
 ├── data/
 │   ├── manifest.csv                                          # Partición congelada por sesiones (3 500 train / 750 val / 750 test)
 │   └── archive_audit.json                                    # Auditoría del archivo PKLot.tar.gz y licencia verificada
@@ -41,10 +38,6 @@ Comparar un método clásico de procesamiento de imágenes implementado con Open
     ├── costs.csv                                             # Latencia CPU lote 1, tamaños y costos de preparación/entrenamiento
     └── figures/                                              # Figuras fig01..fig08 de control, métricas, costos y Grad-CAM
 ```
-
-> **Archivos excluidos en `.gitignore`:** el comprimido original `PKLot.tar.gz` (4.6 GB), las diapositivas de `teoria/` (196 MB), `.venv/`, `experiments/`, `data/inventory.csv`, `data/annotations.jsonl`, `data/exclusions.csv`, `data/manifest_provisional.csv` y `data/crops/`.
-
----
 
 ## 3. Instalación y preparación del entorno
 
@@ -91,14 +84,6 @@ La partición agrupa fotografías completas por `(camera_id, capture_date)` (`3 
 | `sunny` | Clásico 5B / MobileNetV2 | 0.8108 / 0.9921 | 0.9600 / 1.0000 | 0.8791 / 0.9960 | 0.8669 / 0.9960 | 0.8680 / 0.9960 | 250 |
 | `rainy` | Clásico 5B / MobileNetV2 | 0.8986 / 0.9843 | 0.9920 / 1.0000 | 0.9430 / 0.9921 | 0.9398 / 0.9920 | 0.9400 / 0.9920 | 250 |
 
-### Latencia y recursos (CPU lote 1, `Intel(R) Core(TM) Ultra 7 155U`, `100` imágenes × `5` repeticiones)
-
-| Método | Calibración / Entrenamiento | Latencia media | Mediana | p95 | Tamaño artefactos |
-|---|---:|---:|---:|---:|---:|
-| Clásico 5B (`blur=5`, `diff_thresh=45`, `tau=0.16`) | 1.041 s | 0.1684 ms | 0.1292 ms | 0.3280 ms | 0.9616 MB |
-| CNN MobileNetV2 (base congelada, mejor época 18/20) | 1096.213 s | 18.3169 ms | 17.8584 ms | 20.6873 ms | 9.1877 MB |
-
----
 
 ## 6. Licencia y referencias
 
