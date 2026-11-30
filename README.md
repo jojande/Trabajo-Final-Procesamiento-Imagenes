@@ -1,7 +1,7 @@
 # Clasificación visual de estacionamientos: Enfoque clásico (OpenCV) vs. MobileNetV2
 
 **Curso:** Procesamiento de Imágenes — 2026-2 (Tema N.º 3)  
-**Integrantes:** `[Completar: Integrante 1 | Integrante 2 | Integrante 3 | Integrante 4]`  
+**Integrantes:** Jose Andrés Díaz Orihuela | Vivianne Fátima Ríos Hasegawa | Alejandro Jhoshua García Hernández  
 **Tarea principal:** Clasificación binaria de **un espacio de estacionamiento previamente delimitado** (`0 = libre`, `1 = ocupado`).
 
 ---
